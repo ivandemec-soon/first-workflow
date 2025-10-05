@@ -1,12 +1,10 @@
 name: first
-
 on: [push]
-
 jobs:
     job1:
         name: First job
         runs-on: ubuntu-latest
-        - steps:
+        steps:
             - name: Step One
               uses: actions/checkout@v4
             - name: Step Two
@@ -14,6 +12,7 @@ jobs:
     job2:
         name: Second job
         runs-on: windows-latest
+        steps:
             - name: Step One
               uses: actions/checkout@v4
             - name: Step Two
